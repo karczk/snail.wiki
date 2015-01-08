@@ -66,7 +66,7 @@ FF, Chrome or IE9.
 1. The first node is always at the center (0, 0).
 1. Second node is on declared position (input parameters).
 1. Next nodes is computed using 3 nodes: central node, next to central node, last node.
-1. Using nodes from the point number 3, intersections are computed. They must be filtered, because only one is valid.
+1. Using nodes from the point number 3, intersections are computed. These points must be filtered, because only one is valid.
 1. On each iteration, central node can be different.
 
 Problematic part is filtering and positioning of the current central node.
