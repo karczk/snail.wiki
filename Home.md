@@ -4,6 +4,8 @@ Library for generating nodes to the diagram in the shape of a snail. Snail.js ju
 ### Demo
 Try out the demo, which is located in the "demo" folder.
 
+![chart](https://raw.githubusercontent.com/karczk/snail/master/demo/demo.png)
+
 ### How to use it
 - Import script
 ```
