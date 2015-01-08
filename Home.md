@@ -57,7 +57,7 @@ Typical chart contains 50-100 nodes. This type of graph is not suitable for a la
 |   10 000 |  50 ms |
 
 ### Issues
-The current algorithm is very simple. It is correct for the data, where there are no significant differences for the next values. For example: 800, 600, 450, ..., 280, 250... is ok. 800, 600, 450 ..., 280, 1, 0.9, 0.85 is not ok - almost for sure something will be wrong. On that situation, there is a lot of boundary conditions.
+The current algorithm is very simple. It is correct for the data, when there are no significant differences for the next values. For example: 800, 600, 450, ..., 280, 250... is ok. 800, 600, 450 ..., 280, 1, 0.9, 0.85 is not ok - almost for sure something will be wrong. On that situation, there is a lot of boundary conditions.
 
 ### Algorithm
 1. The first node is always at the center (0, 0).
