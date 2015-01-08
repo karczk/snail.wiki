@@ -15,7 +15,7 @@ Try out the demo, which is located in the "demo" folder.
 ```
 var nodes = snail.Generate({ 
     data: [{ value: 100, name: "first" }, { value: 70, name: "second" }], // etc.
-    clockwise: true,
+    clockwise: false,
     startPosition: "right",
     positiveCoordinates: true,
     valueSelector: function(element) {
